@@ -21,7 +21,6 @@ public class PromptFade : MonoBehaviour
     public void Show()
     {
         shouldShow = true;
-        Debug.Log("ui ditampilkan");
     }
 
     public void Hide()

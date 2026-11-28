@@ -72,6 +72,12 @@ TagManager:
   - name: ground
     uniqueID: 3938342515
     locked: 0
+  - name: awan depan
+    uniqueID: 1220229931
+    locked: 0
+  - name: effect
+    uniqueID: 4176624149
+    locked: 0
   m_RenderingLayers:
   - Default
   m_MigratedRenderPipelines: []

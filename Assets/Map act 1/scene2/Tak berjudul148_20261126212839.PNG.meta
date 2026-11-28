@@ -1,0 +1,626 @@
+fileFormatVersion: 2
+guid: 7fde6f3cdaf6b42a68e7d89cc7ecc099
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6970026201869703043
+    second: Tak berjudul148_20261126212839_0
+  - first:
+      213: 4951031061311800814
+    second: Tak berjudul148_20261126212839_1
+  - first:
+      213: 7435633604090437363
+    second: Tak berjudul148_20261126212839_2
+  - first:
+      213: 775931709068545453
+    second: Tak berjudul148_20261126212839_3
+  - first:
+      213: 4601493921652048798
+    second: Tak berjudul148_20261126212839_4
+  - first:
+      213: 824315157099926941
+    second: Tak berjudul148_20261126212839_5
+  - first:
+      213: -5705222019065433634
+    second: Tak berjudul148_20261126212839_6
+  - first:
+      213: -3287217186073469443
+    second: Tak berjudul148_20261126212839_7
+  - first:
+      213: 2254483431681130915
+    second: Tak berjudul148_20261126212839_8
+  - first:
+      213: -4089354742499078886
+    second: Tak berjudul148_20261126212839_9
+  - first:
+      213: -625950558620752558
+    second: Tak berjudul148_20261126212839_10
+  - first:
+      213: -2364820540128762983
+    second: Tak berjudul148_20261126212839_11
+  - first:
+      213: 5565911092504918510
+    second: Tak berjudul148_20261126212839_12
+  - first:
+      213: 3628697686638875926
+    second: Tak berjudul148_20261126212839_13
+  - first:
+      213: 3231690187858731905
+    second: Tak berjudul148_20261126212839_14
+  - first:
+      213: 7498771283641140629
+    second: Tak berjudul148_20261126212839_15
+  - first:
+      213: -8415565881426331644
+    second: Tak berjudul148_20261126212839_16
+  - first:
+      213: 7639537888550137817
+    second: Tak berjudul148_20261126212839_17
+  - first:
+      213: -1952041381266144638
+    second: Tak berjudul148_20261126212839_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tak berjudul148_20261126212839_0
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 1040
+        width: 54
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d782462291e754f90800000000000000
+      internalID: -6970026201869703043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tak berjudul148_20261126212839_1
+      rect:
+        serializedVersion: 2
+        x: 4334
+        y: 653
+        width: 399
+        height: 404
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee54a61c48895b440800000000000000
+      internalID: 4951031061311800814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tak berjudul148_20261126212839_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 697
+        width: 538
+        height: 301
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fe94c30e5da03760800000000000000
+      internalID: 7435633604090437363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tak berjudul148_20261126212839_3
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 1958
+        height: 761
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dad0ef047c9a4ca00800000000000000
+      internalID: 775931709068545453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tak berjudul148_20261126212839_4
+      rect:
+        serializedVersion: 2
+        x: 4559
+        y: 286
+        width: 10
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e93803c875acbdf30800000000000000
+      internalID: 4601493921652048798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tak berjudul148_20261126212839_5
+      rect:
+        serializedVersion: 2
+        x: 4568
+        y: 281
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9559e9944e807b00800000000000000
+      internalID: 824315157099926941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tak berjudul148_20261126212839_6
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 267
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed13edc1dcaf2d0b0800000000000000
+      internalID: -5705222019065433634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tak berjudul148_20261126212839_7
+      rect:
+        serializedVersion: 2
+        x: 4573
+        y: 262
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfd188cb2657162d0800000000000000
+      internalID: -3287217186073469443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tak berjudul148_20261126212839_8
+      rect:
+        serializedVersion: 2
+        x: 4572
+        y: 254
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a18b518cb8894f10800000000000000
+      internalID: 2254483431681130915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tak berjudul148_20261126212839_9
+      rect:
+        serializedVersion: 2
+        x: 4578
+        y: 72
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d88cc2781bf37c0800000000000000
+      internalID: -4089354742499078886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tak berjudul148_20261126212839_10
+      rect:
+        serializedVersion: 2
+        x: 4610
+        y: 63
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 255e37a884d2057f0800000000000000
+      internalID: -625950558620752558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tak berjudul148_20261126212839_11
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 45
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993e3148f387e2fd0800000000000000
+      internalID: -2364820540128762983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tak berjudul148_20261126212839_12
+      rect:
+        serializedVersion: 2
+        x: 4580
+        y: 40
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9792036a61e3d40800000000000000
+      internalID: 5565911092504918510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tak berjudul148_20261126212839_13
+      rect:
+        serializedVersion: 2
+        x: 4594
+        y: 48
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61554610259bb5230800000000000000
+      internalID: 3628697686638875926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tak berjudul148_20261126212839_14
+      rect:
+        serializedVersion: 2
+        x: 4602
+        y: 40
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1836f678a1549dc20800000000000000
+      internalID: 3231690187858731905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tak berjudul148_20261126212839_15
+      rect:
+        serializedVersion: 2
+        x: 4625
+        y: 27
+        width: 38
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 595845590ccf01860800000000000000
+      internalID: 7498771283641140629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tak berjudul148_20261126212839_16
+      rect:
+        serializedVersion: 2
+        x: 4713
+        y: 8
+        width: 20
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408bfad1b67e53b80800000000000000
+      internalID: -8415565881426331644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tak berjudul148_20261126212839_17
+      rect:
+        serializedVersion: 2
+        x: 4445
+        y: 13
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9df2b2fcb37150a60800000000000000
+      internalID: 7639537888550137817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tak berjudul148_20261126212839_18
+      rect:
+        serializedVersion: 2
+        x: 4452
+        y: 0
+        width: 228
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 282c4c2c4b4f8e4e0800000000000000
+      internalID: -1952041381266144638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tak berjudul148_20261126212839_0: -6970026201869703043
+      Tak berjudul148_20261126212839_1: 4951031061311800814
+      Tak berjudul148_20261126212839_10: -625950558620752558
+      Tak berjudul148_20261126212839_11: -2364820540128762983
+      Tak berjudul148_20261126212839_12: 5565911092504918510
+      Tak berjudul148_20261126212839_13: 3628697686638875926
+      Tak berjudul148_20261126212839_14: 3231690187858731905
+      Tak berjudul148_20261126212839_15: 7498771283641140629
+      Tak berjudul148_20261126212839_16: -8415565881426331644
+      Tak berjudul148_20261126212839_17: 7639537888550137817
+      Tak berjudul148_20261126212839_18: -1952041381266144638
+      Tak berjudul148_20261126212839_2: 7435633604090437363
+      Tak berjudul148_20261126212839_3: 775931709068545453
+      Tak berjudul148_20261126212839_4: 4601493921652048798
+      Tak berjudul148_20261126212839_5: 824315157099926941
+      Tak berjudul148_20261126212839_6: -5705222019065433634
+      Tak berjudul148_20261126212839_7: -3287217186073469443
+      Tak berjudul148_20261126212839_8: 2254483431681130915
+      Tak berjudul148_20261126212839_9: -4089354742499078886
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

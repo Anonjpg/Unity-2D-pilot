@@ -21,7 +21,7 @@ public class AimCameraController : MonoBehaviour
     public Vector2 aimRightScreenPosition = new Vector2(0.25f, 0.5f);
     public Vector2 aimLeftScreenPosition = new Vector2(0.75f, 0.5f);
 
-    void LateUpdate()
+    void FixedUpdate()
     {
         if (player == null || cameraTarget == null ||
             aimController == null || cinemachineCamera == null ||

@@ -115,4 +115,41 @@ public class InventoryController : MonoBehaviour
             }
         }
     }
+
+
+    public bool TryAddExistingItem(GameObject item)
+    {
+        foreach (Transform slotTransform in inventoryPanel.transform)
+        {
+            Slot slot = slotTransform.GetComponent<Slot>();
+
+            if (slot != null && slot.currentItem == null)
+            {
+                item.transform.SetParent(slotTransform, false);
+
+                RectTransform rt = item.GetComponent<RectTransform>();
+
+                if (rt != null)
+                {
+                    rt.anchoredPosition = Vector2.zero;
+                    rt.localScale = new Vector3(1f, 0.8f, 1f);
+                }
+
+                UnityEngine.UI.Image itemImage = item.GetComponent<UnityEngine.UI.Image>();
+
+                if (itemImage != null)
+                {
+                    itemImage.enabled = true;
+                }
+
+                slot.currentItem = item;
+                return true;
+            }
+        }
+
+        return false;
+    }
+
+    
+
 }

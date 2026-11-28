@@ -12,6 +12,14 @@ PrefabInstance:
       propertyPath: ID
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: -5719501779180930836, guid: 16665d3b7ac21460e8f91d5ca4163082, type: 3}
+      propertyPath: itemIcon
+      value: 
+      objectReference: {fileID: -6330212119308644906, guid: d232b4b5694424014b9c867501f26107, type: 3}
+    - target: {fileID: -5719501779180930836, guid: 16665d3b7ac21460e8f91d5ca4163082, type: 3}
+      propertyPath: itemName
+      value: Makarov
+      objectReference: {fileID: 0}
     - target: {fileID: 785457968439102382, guid: 16665d3b7ac21460e8f91d5ca4163082, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -103,7 +111,11 @@ PrefabInstance:
     - target: {fileID: 5935272917147864387, guid: 16665d3b7ac21460e8f91d5ca4163082, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -6330212119308644906, guid: d232b4b5694424014b9c867501f26107, type: 3}
+      objectReference: {fileID: 0}
+    - target: {fileID: 5935272917147864387, guid: 16665d3b7ac21460e8f91d5ca4163082, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

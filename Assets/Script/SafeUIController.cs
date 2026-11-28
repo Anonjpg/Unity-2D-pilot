@@ -13,9 +13,13 @@ public class SafeUIController : MonoBehaviour
     public bool isOpen = false;
    public bool isUnlocked = false;
 
+   public ChestNotif chestNotif;
+   public GameObject OpenChest;
+
    void Start()
     {
         safeUI.SetActive(false);
+        OpenChest.SetActive(false);
     }
 
     public void OpenSafeUI()
@@ -68,6 +72,7 @@ public class SafeUIController : MonoBehaviour
             statusText.text = "Unlocked!";
             isUnlocked = true;
             codeDisplay.text = "222";
+            OpenChest.SetActive(true);
         }   
         else
         {

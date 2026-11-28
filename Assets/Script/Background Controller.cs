@@ -1,3 +1,4 @@
+
 using UnityEngine;
 
 public class BackgroundController : MonoBehaviour
@@ -21,8 +22,10 @@ public class BackgroundController : MonoBehaviour
         if (!parallaxActive)
             return;
 
-        float distance = cam.transform.position.x * parallaxEffect;
+        float distance =
+            (cam.transform.position.x - startCameraPos) * parallaxEffect;
 
         transform.position = new Vector3(startPos + distance, transform.position.y, transform.position.z);
     }
 }
+
