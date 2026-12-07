@@ -78,6 +78,9 @@ TagManager:
   - name: effect
     uniqueID: 4176624149
     locked: 0
+  - name: Loading
+    uniqueID: 3625603817
+    locked: 0
   m_RenderingLayers:
   - Default
   m_MigratedRenderPipelines: []

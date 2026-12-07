@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2789551182b4e4e26b0bbc30cdd0f0a4, type: 3}
+  m_Name: DialougeRespond1
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  dialogueLines:
+  - speakerName: Void
+    text: Self-driving cars, huh? Must've been nice. Imagine being too lazy to even steer your own car.
+    changeCamera: 0
+    orthographicSize: 13
+    cameraTargetOffset: {x: 0, y: 4, z: 0}
+    changePlayerPosition: 0
+    playerPosition: {x: 0, y: 0, z: 0}
+    changeNPCPosition: 0
+    npcPosition: {x: 0, y: 0, z: 0}
+  - speakerName: Void
+    text: Though, I suppose having a house that takes care of everything sounds convenient. No cooking, no cleaning... just sitting around, waiting for the machines to do your living for you.
+    changeCamera: 0
+    orthographicSize: 13
+    cameraTargetOffset: {x: 0, y: 4, z: 0}
+    changePlayerPosition: 0
+    playerPosition: {x: 0, y: 0, z: 0}
+    changeNPCPosition: 0
+    npcPosition: {x: 0, y: 0, z: 0}
+  - speakerName: Void
+    text: Funny, isn't it? Humans spent centuries trying to make life easier. And somehow, they made a world where there was hardly anything left to do.
+    changeCamera: 0
+    orthographicSize: 13
+    cameraTargetOffset: {x: 0, y: 4, z: 0}
+    changePlayerPosition: 0
+    playerPosition: {x: 0, y: 0, z: 0}
+    changeNPCPosition: 0
+    npcPosition: {x: 0, y: 0, z: 0}
+  - speakerName: Void
+    text: Well... I guess they got what they wanted.
+    changeCamera: 0
+    orthographicSize: 13
+    cameraTargetOffset: {x: 0, y: 4, z: 0}
+    changePlayerPosition: 0
+    playerPosition: {x: 0, y: 0, z: 0}
+    changeNPCPosition: 0
+    npcPosition: {x: 0, y: 0, z: 0}
+  - speakerName: Void
+    text: Shame they aren't around to enjoy it.
+    changeCamera: 0
+    orthographicSize: 13
+    cameraTargetOffset: {x: 0, y: 4, z: 0}
+    changePlayerPosition: 0
+    playerPosition: {x: 0, y: 0, z: 0}
+    changeNPCPosition: 0
+    npcPosition: {x: 0, y: 0, z: 0}

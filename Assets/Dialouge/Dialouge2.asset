@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2789551182b4e4e26b0bbc30cdd0f0a4, type: 3}
+  m_Name: Dialouge2
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  dialogueLines:
+  - speakerName: Void
+    text: wait!!!
+    changeCamera: 0
+    orthographicSize: 0
+    cameraTargetOffset: {x: 0, y: 0, z: 0}
+    changePlayerPosition: 0
+    playerPosition: {x: 0, y: 0, z: 0}
+    changeNPCPosition: 0
+    npcPosition: {x: 0, y: 0, z: 0}
+  - speakerName: Void
+    text: look at that, did you see it? it's seems so strange...
+    changeCamera: 1
+    orthographicSize: 13
+    cameraTargetOffset: {x: 100, y: 4, z: 0}
+    changePlayerPosition: 0
+    playerPosition: {x: 0, y: 0, z: 0}
+    changeNPCPosition: 0
+    npcPosition: {x: 0, y: 0, z: 0}
+  - speakerName: Void
+    text: I kinda wanna check it out; feels like there might be something good there, or...
+    changeCamera: 1
+    orthographicSize: 13
+    cameraTargetOffset: {x: 100, y: 4, z: 0}
+    changePlayerPosition: 0
+    playerPosition: {x: 0, y: 0, z: 0}
+    changeNPCPosition: 0
+    npcPosition: {x: 0, y: 0, z: 0}
+  - speakerName: Void
+    text: nevermind... let's goo!!
+    changeCamera: 1
+    orthographicSize: 13
+    cameraTargetOffset: {x: 0, y: 4, z: 0}
+    changePlayerPosition: 0
+    playerPosition: {x: 0, y: 0, z: 0}
+    changeNPCPosition: 0
+    npcPosition: {x: 0, y: 0, z: 0}

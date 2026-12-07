@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -11,16 +12,26 @@ public class HistoricalFragment : MonoBehaviour
 
     [Header("UI")]
     [SerializeField] private HistoryUI historyUI;
-    [SerializeField] private GameObject Interaksi;
     [SerializeField] private PromptFade promptFade;
 
+    [Header("NPC Response")]
+    [SerializeField] private DialogueManager dialogueManager;
+    [SerializeField] private DialogueData responseDialogue;
+    [SerializeField] private GameObject npc;
+
+    [Header("Objective")]
+    [SerializeField] private ObjectiveManager objectiveManager;
+
     private bool playerInRange;
+    private bool consumed;
 
     private void Update()
     {
         bool canShowPrompt =
             playerInRange &&
+            !consumed &&
             historyUI != null &&
+            historyUI.CanOpen &&
             !historyUI.IsOpen;
 
         if (promptFade != null)
@@ -31,14 +42,10 @@ public class HistoricalFragment : MonoBehaviour
                 promptFade.Hide();
         }
 
-        if (!playerInRange || historyUI == null)
+        if (!canShowPrompt)
             return;
 
-        if (historyUI.IsOpen)
-            return;
-
-        if (Keyboard.current != null &&
-            Keyboard.current.eKey.wasPressedThisFrame)
+        if (Keyboard.current.eKey.wasPressedThisFrame)
         {
             historyUI.ShowHistory(this);
         }
@@ -47,16 +54,41 @@ public class HistoricalFragment : MonoBehaviour
     private void OnTriggerEnter2D(Collider2D other)
     {
         if (other.CompareTag("Player"))
-        {
             playerInRange = true;
-        }
     }
 
     private void OnTriggerExit2D(Collider2D other)
     {
         if (other.CompareTag("Player"))
-        {
             playerInRange = false;
+    }
+
+    public void OnReadComplete()
+    {
+        if (consumed)
+            return;
+
+        consumed = true;
+
+        if (promptFade != null)
+            promptFade.Hide();
+
+        // Update objective progress
+        if (objectiveManager != null)
+            objectiveManager.RegisterRemnantRead();
+
+        // Remove note from scene
+        gameObject.SetActive(false);
+        Destroy(gameObject);
+
+        // Start NPC response
+        if (dialogueManager != null && responseDialogue != null)
+        {
+            Debug.Log($"Dialog terpanggil");
+            dialogueManager.StartDialogue(
+                responseDialogue,
+                npc
+            );
         }
     }
 }

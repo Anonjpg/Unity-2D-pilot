@@ -10,6 +10,7 @@ public class AimCameraController : MonoBehaviour
     public AimController aimController;
     public CinemachineCamera cinemachineCamera;
     public CinemachinePositionComposer positionComposer;
+    [Header("Dialogue")]public bool dialogueActive = false;
 
     [Header("Zoom")]
     public float normalSize = 13.69f;
@@ -23,6 +24,9 @@ public class AimCameraController : MonoBehaviour
 
     void FixedUpdate()
     {
+        if (dialogueActive)
+            return;
+
         if (player == null || cameraTarget == null ||
             aimController == null || cinemachineCamera == null ||
             positionComposer == null)

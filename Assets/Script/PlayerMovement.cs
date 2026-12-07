@@ -17,6 +17,7 @@ public class PlayerMovement : MonoBehaviour
     public AimController aimCont;
     public AudioSource WalkAudioSource;
     public AudioClip WalkSfx;
+    private bool isMovementLocked = false;
     public float footstepInterval = 0.5f;
     private float footstepTimer;
 
@@ -30,6 +31,12 @@ public class PlayerMovement : MonoBehaviour
 
     void Update()
     {
+        if (isMovementLocked)
+        {
+            horizontalInput = 0f;
+            return;
+        }
+
         if (isFinishing)
         {
             horizontalInput = 0f;
@@ -99,6 +106,13 @@ public class PlayerMovement : MonoBehaviour
 
     void isRunning()
     {
+        if (isMovementLocked)
+        {
+            rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+            animator.SetFloat("xVelocity", 0f);
+            return;
+        }
+
         if (isFinishing)
         {
             horizontalInput = 0f;
@@ -169,6 +183,17 @@ public class PlayerMovement : MonoBehaviour
         else
         {
             footstepTimer = 0;
+        }
+    }
+
+    public void SetMovementLocked(bool locked)
+    {
+        isMovementLocked = locked;
+
+        if (locked && rb != null)
+        {
+            horizontalInput = 0f;
+            rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
         }
     }
 }

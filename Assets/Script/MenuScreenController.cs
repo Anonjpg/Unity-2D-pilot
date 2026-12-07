@@ -5,7 +5,7 @@ public class MenuScreenController : MonoBehaviour
 {
     public void NewGame()
     {
-        SceneManager.LoadSceneAsync(1);
+        SceneManager.LoadSceneAsync("pilot");
     }
 
     public void ExitGame()
