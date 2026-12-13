@@ -9,10 +9,7 @@ public class SafeInteraction : MonoBehaviour
 
     void Update()
     {
-        if (playerInRange &&
-            !safeUIController.isOpen &&
-            !safeUIController.isUnlocked &&
-            Input.GetKeyDown(KeyCode.E))
+        if (playerInRange && !safeUIController.isOpen && !safeUIController.isUnlocked && Input.GetKeyDown(KeyCode.E))
         {
             safeUIController.OpenSafeUI();
         }

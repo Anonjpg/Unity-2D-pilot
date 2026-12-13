@@ -1,11 +1,22 @@
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 public class MenuScreenController : MonoBehaviour
 {
     public void NewGame()
     {
-        SceneManager.LoadSceneAsync("pilot");
+        MainMenuFadeController fade = MainMenuFadeController.Instance;
+        if (fade != null)
+            fade.FadeToBlack(LoadNewGame);
+        else
+            LoadNewGame();
+    }
+
+    private void LoadNewGame()
+    {
+        if (SaveController.Instance != null)
+            SaveController.Instance.ClearTransitionInventory();
+
+        LoadingSceneManager.LoadTargetScene("pilot");
     }
 
     public void ExitGame()

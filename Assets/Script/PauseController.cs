@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 public class PauseController : MonoBehaviour
 {
@@ -15,16 +14,19 @@ public class PauseController : MonoBehaviour
         if(Input.GetKeyDown(KeyCode.Escape))
         {
             PausePanel.SetActive(!PausePanel.activeSelf);
+            Time.timeScale = PausePanel.activeSelf ? 0f : 1f;
         }
     }
 
     public void ExitGame()
     {
-        SceneManager.LoadSceneAsync(0);
+        Time.timeScale = 1f;
+        LoadingSceneManager.LoadTargetScene("MainMenu");
     }
 
     public void Continue()
     {
         PausePanel.SetActive(false);
+        Time.timeScale = 1f;
     }
 }

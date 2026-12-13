@@ -9,25 +9,37 @@ public class ItemDictionary : MonoBehaviour
     private void Awake()
     {
         itemDictionary = new Dictionary<int, GameObject>();
+        if (itemPrefabs == null)
+            return;
 
-        for (int i = 0; i < itemPrefabs.Count; i++)
+        foreach (Item item in itemPrefabs)
         {
-            if(itemPrefabs[i] != null)
+            if (item == null)
+                continue;
+
+            if (item.ID <= 0)
             {
-                itemPrefabs[i].ID = i + 1;
+                Debug.LogWarning($"Item '{item.name}' memiliki ID tidak valid ({item.ID}) dan tidak ditambahkan ke ItemDictionary.");
+                continue;
             }
-        }
 
-        foreach(Item item in itemPrefabs)
-        {
-            itemDictionary[item.ID] = item.gameObject;
+            if (itemDictionary.ContainsKey(item.ID))
+            {
+                Debug.LogWarning($"ID item {item.ID} terdaftar lebih dari sekali. Item '{item.name}' dilewati.");
+                continue;
+            }
+
+            itemDictionary.Add(item.ID, item.gameObject);
         }
     }
 
-   public GameObject GetItemPrefab(int itemID)
+    public GameObject GetItemPrefab(int itemID)
     {
+        if (itemDictionary == null)
+            return null;
+
         itemDictionary.TryGetValue(itemID, out GameObject prefab);
-        if(prefab == null)
+        if (prefab == null)
         {
             Debug.LogWarning($"Item with ID {itemID} not found in dictionary");
         }

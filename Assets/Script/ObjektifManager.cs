@@ -111,6 +111,30 @@ private bool completionTriggerSpawned;
         return collectedRemnants >= requiredRemnants;
     }
 
+    public ObjectiveSaveData CaptureProgress()
+    {
+        return new ObjectiveSaveData
+        {
+            collectedRemnants = collectedRemnants,
+            checkpointCompleted = checkpointCompleted
+        };
+    }
+
+    public void RestoreProgress(ObjectiveSaveData progress)
+    {
+        if (progress == null)
+            return;
+
+        collectedRemnants = Mathf.Clamp(progress.collectedRemnants, 0, Mathf.Max(0, requiredRemnants));
+        checkpointCompleted = progress.checkpointCompleted;
+
+        UpdateRemnantsUI();
+        UpdateCheckpointUI();
+
+        if (AreRemnantsCompleted())
+            SpawnCompletionTrigger();
+    }
+
     private void SpawnCompletionTrigger()
     {
         if (completionTriggerSpawned)

@@ -1,0 +1,860 @@
+fileFormatVersion: 2
+guid: 41d05f9d85a644a49a0defedc1dc2b36
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2047226465448294288
+    second: LogoGame_0
+  - first:
+      213: -6121862913711445415
+    second: LogoGame_1
+  - first:
+      213: -3080101464142231461
+    second: LogoGame_2
+  - first:
+      213: -8661324496171067373
+    second: LogoGame_3
+  - first:
+      213: 3738929698782198986
+    second: LogoGame_4
+  - first:
+      213: -9214340519112710335
+    second: LogoGame_5
+  - first:
+      213: -2097807565208066116
+    second: LogoGame_6
+  - first:
+      213: 548640720595134319
+    second: LogoGame_7
+  - first:
+      213: -6524588288055678158
+    second: LogoGame_8
+  - first:
+      213: 7761283373297457345
+    second: LogoGame_9
+  - first:
+      213: 9173470599479921097
+    second: LogoGame_10
+  - first:
+      213: -7589486190317673692
+    second: LogoGame_11
+  - first:
+      213: -7044848265892209661
+    second: LogoGame_12
+  - first:
+      213: 7819787902879998022
+    second: LogoGame_13
+  - first:
+      213: 3603170662029496289
+    second: LogoGame_14
+  - first:
+      213: 8521025268007918161
+    second: LogoGame_15
+  - first:
+      213: -947321800898900233
+    second: LogoGame_16
+  - first:
+      213: -7869906162399075536
+    second: LogoGame_17
+  - first:
+      213: 4862797446104354827
+    second: LogoGame_18
+  - first:
+      213: 2353454300785204056
+    second: LogoGame_19
+  - first:
+      213: 3884427474435298126
+    second: LogoGame_20
+  - first:
+      213: -361814419505623435
+    second: LogoGame_21
+  - first:
+      213: 6306045843585061573
+    second: LogoGame_22
+  - first:
+      213: 9205505699100076158
+    second: LogoGame_23
+  - first:
+      213: -4128122088717974250
+    second: LogoGame_24
+  - first:
+      213: -4481617747909643832
+    second: LogoGame_25
+  - first:
+      213: -7401966750546340458
+    second: LogoGame_26
+  - first:
+      213: -6865075852469704449
+    second: LogoGame_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LogoGame_0
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 744
+        width: 165
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 097f2d7af95396c10800000000000000
+      internalID: 2047226465448294288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoGame_1
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 747
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a67907d16ca0ba0800000000000000
+      internalID: -6121862913711445415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoGame_2
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 717
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5844a599084145d0800000000000000
+      internalID: -3080101464142231461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoGame_3
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 684
+        width: 52
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3189559a24bccc780800000000000000
+      internalID: -8661324496171067373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoGame_4
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 600
+        width: 85
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc321850c853e330800000000000000
+      internalID: 3738929698782198986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoGame_5
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 600
+        width: 71
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1476cc61e16102080800000000000000
+      internalID: -9214340519112710335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoGame_6
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 598
+        width: 77
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb765a4522713e2e0800000000000000
+      internalID: -2097807565208066116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoGame_7
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 600
+        width: 68
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f67236c14d92d9700800000000000000
+      internalID: 548640720595134319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoGame_8
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 598
+        width: 79
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23b64c055810475a0800000000000000
+      internalID: -6524588288055678158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoGame_9
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 598
+        width: 74
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c85a826b1e95bb60800000000000000
+      internalID: 7761283373297457345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoGame_10
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 600
+        width: 76
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c98d7738e6be4f70800000000000000
+      internalID: 9173470599479921097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoGame_11
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 600
+        width: 69
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 423e16e458abca690800000000000000
+      internalID: -7589486190317673692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoGame_12
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 600
+        width: 71
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30cd7fec3dbab3e90800000000000000
+      internalID: -7044848265892209661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoGame_13
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 569
+        width: 81
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6402f0aaaa7758c60800000000000000
+      internalID: 7819787902879998022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoGame_14
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 600
+        width: 71
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef806f60a8010230800000000000000
+      internalID: 3603170662029496289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoGame_15
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 600
+        width: 76
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a5dbdb553c04670800000000000000
+      internalID: 8521025268007918161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoGame_16
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 534
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe007957df6ad2f0800000000000000
+      internalID: -947321800898900233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoGame_17
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 534
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 033ab86ba0a78c290800000000000000
+      internalID: -7869906162399075536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoGame_18
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 534
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b001ab553802c7340800000000000000
+      internalID: 4862797446104354827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoGame_19
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 534
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85bda69a73629a020800000000000000
+      internalID: 2353454300785204056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoGame_20
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 534
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e43db79153248e530800000000000000
+      internalID: 3884427474435298126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoGame_21
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 534
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ec0c2d3b39afaf0800000000000000
+      internalID: -361814419505623435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoGame_22
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 534
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c2573ca843938750800000000000000
+      internalID: 6306045843585061573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoGame_23
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 534
+        width: 39
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e78a1b419a680cf70800000000000000
+      internalID: 9205505699100076158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoGame_24
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 534
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 615858005d6f5b6c0800000000000000
+      internalID: -4128122088717974250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoGame_25
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 534
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c172c427681ec1c0800000000000000
+      internalID: -4481617747909643832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoGame_26
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 559
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695de6a257ee64990800000000000000
+      internalID: -7401966750546340458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LogoGame_27
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 534
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff86e6982e95ab0a0800000000000000
+      internalID: -6865075852469704449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LogoGame_0: 2047226465448294288
+      LogoGame_1: -6121862913711445415
+      LogoGame_10: 9173470599479921097
+      LogoGame_11: -7589486190317673692
+      LogoGame_12: -7044848265892209661
+      LogoGame_13: 7819787902879998022
+      LogoGame_14: 3603170662029496289
+      LogoGame_15: 8521025268007918161
+      LogoGame_16: -947321800898900233
+      LogoGame_17: -7869906162399075536
+      LogoGame_18: 4862797446104354827
+      LogoGame_19: 2353454300785204056
+      LogoGame_2: -3080101464142231461
+      LogoGame_20: 3884427474435298126
+      LogoGame_21: -361814419505623435
+      LogoGame_22: 6306045843585061573
+      LogoGame_23: 9205505699100076158
+      LogoGame_24: -4128122088717974250
+      LogoGame_25: -4481617747909643832
+      LogoGame_26: -7401966750546340458
+      LogoGame_27: -6865075852469704449
+      LogoGame_3: -8661324496171067373
+      LogoGame_4: 3738929698782198986
+      LogoGame_5: -9214340519112710335
+      LogoGame_6: -2097807565208066116
+      LogoGame_7: 548640720595134319
+      LogoGame_8: -6524588288055678158
+      LogoGame_9: 7761283373297457345
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

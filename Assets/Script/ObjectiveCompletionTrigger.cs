@@ -1,6 +1,5 @@
 
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 public class ObjectiveCompletionTrigger : MonoBehaviour
 {
@@ -48,6 +47,6 @@ public class ObjectiveCompletionTrigger : MonoBehaviour
         dialogueManager.StartDialogue(
         dialogueData,
         npc,
-        () => sceneTransition.GoToLoadingScene());
+        () => sceneTransition.GoToLoadingScene(nextSceneName));
     }
 }

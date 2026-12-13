@@ -1,6 +1,5 @@
 
 using UnityEngine;
-using UnityEngine.SceneManagement;
 using System.Collections;
 
 public class SceneTransition : MonoBehaviour
@@ -9,13 +8,25 @@ public class SceneTransition : MonoBehaviour
     [SerializeField] private CanvasGroup fadePanel;
     [SerializeField] private float fadeDuration = 1.5f;
     [SerializeField] private float blackScreenDelay = 2.5f;
+    [SerializeField] private string defaultTargetSceneName;
 
     public void GoToLoadingScene()
     {
-        StartCoroutine(FadeAndLoad());
+        GoToLoadingScene(defaultTargetSceneName);
     }
 
-    private IEnumerator FadeAndLoad()
+    public void GoToLoadingScene(string targetSceneName)
+    {
+        if (!LoadingSceneManager.IsSceneAvailable(targetSceneName))
+        {
+            Debug.LogError($"Scene tujuan '{targetSceneName}' tidak ada di Build Settings.", this);
+            return;
+        }
+
+        StartCoroutine(FadeAndLoad(targetSceneName));
+    }
+
+    private IEnumerator FadeAndLoad(string targetSceneName)
     {
         fadePanel.gameObject.SetActive(true);
 
@@ -39,6 +50,9 @@ public class SceneTransition : MonoBehaviour
         yield return new WaitForSecondsRealtime(blackScreenDelay);
 
         // Masuk ke Loading Scene
-        SceneManager.LoadScene("LoadingScreen");
+        if (SaveController.Instance != null)
+            SaveController.Instance.CacheInventoryForSceneTransition();
+
+        LoadingSceneManager.LoadTargetScene(targetSceneName);
     }
 }

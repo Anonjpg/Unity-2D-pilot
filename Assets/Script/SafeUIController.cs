@@ -82,6 +82,47 @@ public class SafeUIController : MonoBehaviour
         }
     }
 
+    public void DebugUnlockPuzzle()
+    {
+        isOpen = true;
+        isUnlocked = true;
+        enteredCode = correctCode;
+
+        if (safeUI != null)
+            safeUI.SetActive(true);
+        if (codeDisplay != null)
+            codeDisplay.text = correctCode;
+        if (statusText != null)
+            statusText.text = "Unlocked!";
+        if (chestNotif != null)
+            chestNotif.gameObject.SetActive(true);
+        if (OpenChest != null)
+            OpenChest.SetActive(true);
+
+        Cursor.visible = true;
+        Cursor.lockState = CursorLockMode.None;
+    }
+
+    public void DebugResetPuzzle()
+    {
+        isOpen = false;
+        isUnlocked = false;
+        enteredCode = "";
+
+        if (safeUI != null)
+            safeUI.SetActive(false);
+        if (codeDisplay != null)
+            codeDisplay.text = "___";
+        if (statusText != null)
+            statusText.text = "";
+        if (OpenChest != null)
+            OpenChest.SetActive(false);
+        if (chestNotif != null)
+            chestNotif.gameObject.SetActive(true);
+
+        Cursor.visible = true;
+    }
+
     void Update()
     {
         if (isOpen && Input.GetKeyDown(KeyCode.Escape))

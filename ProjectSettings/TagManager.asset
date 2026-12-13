@@ -81,6 +81,9 @@ TagManager:
   - name: Loading
     uniqueID: 3625603817
     locked: 0
+  - name: BlackScreen
+    uniqueID: 3414583559
+    locked: 0
   m_RenderingLayers:
   - Default
   m_MigratedRenderPipelines: []

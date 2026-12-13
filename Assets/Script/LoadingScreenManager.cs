@@ -7,6 +7,8 @@ using System.Collections;
 
 public class LoadingSceneManager : MonoBehaviour
 {
+    private static string requestedSceneName;
+
     [Header("Loading Settings")]
     [SerializeField] private string nextSceneName = "Act2_Apartment";
     [SerializeField] private Slider loadingSlider;
@@ -18,8 +20,48 @@ public class LoadingSceneManager : MonoBehaviour
 
     private void Start()
     {
+        if (!string.IsNullOrWhiteSpace(requestedSceneName))
+        {
+            nextSceneName = requestedSceneName;
+            requestedSceneName = null;
+        }
+
+        if (!IsSceneAvailable(nextSceneName))
+        {
+            Debug.LogError($"Scene tujuan '{nextSceneName}' tidak ada di Build Settings.", this);
+            enabled = false;
+            return;
+        }
+
         StartCoroutine(LoadNextScene());
         StartCoroutine(AnimateLoadingText());
+    }
+
+    /// <summary>Loads the shared loading screen, then sends it to the requested scene.</summary>
+    public static bool LoadTargetScene(string targetSceneName)
+    {
+        if (!IsSceneAvailable(targetSceneName))
+        {
+            Debug.LogError($"Scene tujuan '{targetSceneName}' tidak ada di Build Settings.");
+            return false;
+        }
+
+        string requestedTarget = targetSceneName.Trim();
+        if (requestedTarget == "LoadingScreen")
+        {
+            Debug.LogError("LoadingScreen tidak bisa menjadi scene tujuan dirinya sendiri.");
+            return false;
+        }
+
+        requestedSceneName = requestedTarget;
+        SceneManager.LoadScene("LoadingScreen");
+        return true;
+    }
+
+    public static bool IsSceneAvailable(string sceneName)
+    {
+        return !string.IsNullOrWhiteSpace(sceneName) &&
+               Application.CanStreamedLevelBeLoaded(sceneName.Trim());
     }
 
     private IEnumerator LoadNextScene()
@@ -36,14 +78,16 @@ public class LoadingSceneManager : MonoBehaviour
             // Unity progress berhenti di 0.9 sebelum aktivasi.
             float progress = Mathf.Clamp01(operation.progress / 0.9f);
 
-            loadingSlider.value = progress;
+            if (loadingSlider != null)
+                loadingSlider.value = progress;
 
             bool enoughTime =
                 Time.realtimeSinceStartup - startTime >= minimumLoadingTime;
 
             if (operation.progress >= 0.9f && enoughTime)
             {
-                loadingSlider.value = 1f;
+                if (loadingSlider != null)
+                    loadingSlider.value = 1f;
                 operation.allowSceneActivation = true;
             }
 
@@ -53,6 +97,9 @@ public class LoadingSceneManager : MonoBehaviour
 
     private IEnumerator AnimateLoadingText()
     {
+        if (loadingText == null)
+            yield break;
+
         int dots = 0;
 
         while (true)

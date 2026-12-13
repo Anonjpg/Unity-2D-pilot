@@ -109,12 +109,20 @@ PrefabInstance:
       value: Handgun Variant
       objectReference: {fileID: 0}
     - target: {fileID: 5935272917147864387, guid: 16665d3b7ac21460e8f91d5ca4163082, type: 3}
-      propertyPath: m_Sprite
-      value: 
+      propertyPath: m_Size.x
+      value: 29.36
       objectReference: {fileID: 0}
     - target: {fileID: 5935272917147864387, guid: 16665d3b7ac21460e8f91d5ca4163082, type: 3}
+      propertyPath: m_Size.y
+      value: 27.98
+      objectReference: {fileID: 0}
+    - target: {fileID: 5935272917147864387, guid: 16665d3b7ac21460e8f91d5ca4163082, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -6330212119308644906, guid: d232b4b5694424014b9c867501f26107, type: 3}
+    - target: {fileID: 5935272917147864387, guid: 16665d3b7ac21460e8f91d5ca4163082, type: 3}
       propertyPath: m_WasSpriteAssigned
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
