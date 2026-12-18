@@ -2,8 +2,6 @@ using System;
 using System.Collections;
 using NUnit.Framework;
 using Unity.VisualScripting;
-using UnityEditor.Build;
-using UnityEditor.Search;
 using UnityEngine;
 using Unity.Cinemachine;
 using UnityEngine.InputSystem;

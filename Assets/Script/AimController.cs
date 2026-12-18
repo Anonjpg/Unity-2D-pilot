@@ -58,6 +58,18 @@ public class AimController : MonoBehaviour
     [Header("Ammo UI")]
     public TMP_Text ammoText;
 
+    [Header("No Gun UI")]
+    [SerializeField] private CanvasGroup noGunUI;
+    [SerializeField, Min(0f)] private float noGunMessageDuration = 2f;
+
+    private Coroutine noGunMessageRoutine;
+
+    [Header("Out Of Ammo UI")]
+    [SerializeField] private CanvasGroup outOfAmmoUI;
+    [SerializeField, Min(0f)] private float outOfAmmoMessageDuration = 2f;
+
+    private Coroutine outOfAmmoMessageRoutine;
+
     [Header("reload System")]
     public bool isReloading = false;
     public PlayerMovement playerMovementScript;
@@ -81,12 +93,17 @@ public class AimController : MonoBehaviour
 
     void Start()
     {
+        HideNoGunMessage();
+        HideOutOfAmmoMessage();
         SetAim(false);
         UpdateAmmoUI();
     }
 
     void Update()
     {
+        if (noGunMessageRoutine != null && playerEquipment != null && playerEquipment.HasPistol)
+            HideNoGunMessage();
+
         if (Keyboard.current == null)
             return;
 
@@ -97,7 +114,7 @@ public class AimController : MonoBehaviour
                 if (playerEquipment == null ||
                     !playerEquipment.HasPistol)
                 {
-                    Debug.LogWarning("Equip pistol terlebih dahulu!");
+                    ShowNoGunMessage();
                     return;
                 }
 
@@ -131,6 +148,43 @@ public class AimController : MonoBehaviour
         }
             
 
+    }
+
+    private void ShowNoGunMessage()
+    {
+        if (noGunUI == null)
+            return;
+
+        if (noGunMessageRoutine != null)
+            StopCoroutine(noGunMessageRoutine);
+
+        noGunUI.alpha = 1f;
+        noGunUI.interactable = false;
+        noGunUI.blocksRaycasts = false;
+        noGunMessageRoutine = StartCoroutine(HideNoGunMessageAfterDelay());
+    }
+
+    private IEnumerator HideNoGunMessageAfterDelay()
+    {
+        yield return new WaitForSecondsRealtime(noGunMessageDuration);
+        noGunUI.alpha = 0f;
+        noGunMessageRoutine = null;
+    }
+
+    private void HideNoGunMessage()
+    {
+        if (noGunMessageRoutine != null)
+        {
+            StopCoroutine(noGunMessageRoutine);
+            noGunMessageRoutine = null;
+        }
+
+        if (noGunUI != null)
+        {
+            noGunUI.alpha = 0f;
+            noGunUI.interactable = false;
+            noGunUI.blocksRaycasts = false;
+        }
     }
 
     void SetAim(bool aiming)
@@ -231,7 +285,7 @@ public class AimController : MonoBehaviour
     {
         if (currentAmmo <= 0)
         {
-            Debug.Log("Ammo habis");
+            ShowOutOfAmmoMessage();
             return;
         }
 
@@ -285,8 +339,48 @@ public class AimController : MonoBehaviour
        
     }
 
+    private void ShowOutOfAmmoMessage()
+    {
+        if (outOfAmmoUI == null)
+            return;
+
+        if (outOfAmmoMessageRoutine != null)
+            StopCoroutine(outOfAmmoMessageRoutine);
+
+        outOfAmmoUI.alpha = 1f;
+        outOfAmmoUI.interactable = false;
+        outOfAmmoUI.blocksRaycasts = false;
+        outOfAmmoMessageRoutine = StartCoroutine(HideOutOfAmmoMessageAfterDelay());
+    }
+
+    private IEnumerator HideOutOfAmmoMessageAfterDelay()
+    {
+        yield return new WaitForSecondsRealtime(outOfAmmoMessageDuration);
+        outOfAmmoUI.alpha = 0f;
+        outOfAmmoMessageRoutine = null;
+    }
+
+    private void HideOutOfAmmoMessage()
+    {
+        if (outOfAmmoMessageRoutine != null)
+        {
+            StopCoroutine(outOfAmmoMessageRoutine);
+            outOfAmmoMessageRoutine = null;
+        }
+
+        if (outOfAmmoUI != null)
+        {
+            outOfAmmoUI.alpha = 0f;
+            outOfAmmoUI.interactable = false;
+            outOfAmmoUI.blocksRaycasts = false;
+        }
+    }
+
     public void UpdateAmmoUI()
     {
+        if (currentAmmo > 0 && outOfAmmoMessageRoutine != null)
+            HideOutOfAmmoMessage();
+
         if (ammoText != null)
             {
                 ammoText.text = currentAmmo.ToString("00")

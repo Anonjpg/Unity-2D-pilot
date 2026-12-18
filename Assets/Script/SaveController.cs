@@ -117,11 +117,11 @@ public class SaveController : MonoBehaviour
         }
     }
 
-    public void Update(int slotNumber)
+    public void UpdateSave(int slotNumber)
     {
         if (Instance != null && Instance != this)
         {
-            Instance.Update(slotNumber);
+            Instance.UpdateSave(slotNumber);
             return;
         }
 

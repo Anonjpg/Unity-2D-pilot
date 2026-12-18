@@ -1,6 +1,5 @@
 using UnityEngine;
 using System.Collections;
-using UnityEditor.U2D.Sprites;
 
 public class EnemyFlash : MonoBehaviour
 {

@@ -91,12 +91,12 @@ public class PlayerMovement : MonoBehaviour
             normalBodyRenderer.flipX = !isFacingRight;
         }
 
-        if(Input.GetButtonDown("Jump") && isGrounded)
-        {
-            rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpPower);
-            isGrounded = false;
-            animator.SetBool("isJumping", !isGrounded);
-        }
+        //if(Input.GetButtonDown("Jump") && isGrounded)
+        //{
+        //    rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpPower);
+        //    isGrounded = false;
+        //    animator.SetBool("isJumping", !isGrounded);
+        //}
     }
 
     private void LateUpdate()
